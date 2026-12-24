@@ -1,6 +1,6 @@
 # Zhizi Input Method (知字输入法)
 
-English · [中文](README.zh-CN.md) · [Website](https://zhizi.dabblecove.com/)
+English · [中文](README.zh-CN.md) · [Website](https://zhizi.dabblecove.com/) · [Benchmark](https://blog.dabblecove.com/pinyin-ranking-benchmark/) · [Dabble Cove](https://dabblecove.com/)
 
 Zhizi is a Simplified Chinese full-pinyin input method for macOS (Apple Silicon) and Windows 11 (x64). The typing core is fully offline; a small bundled context model, Shunshou-Zhizi, runs on-device and reorders candidates using the text before the caret.
 
